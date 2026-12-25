@@ -1,0 +1,9 @@
+numpy
+scipy
+matplotlib
+jupyterlab
+ipykernel
+roboticstoolbox-python
+spatialmath-python
+pandas
+tabulate
